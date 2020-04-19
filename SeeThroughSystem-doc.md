@@ -16,6 +16,6 @@ This component takes care of listing the actors to be seen and hide the obstacle
 
  | Variable | Documentation | 
  | -------- | ------------- |
- | Bool : Players Must Be Saw | The component will automaticly search for player controller pawn at activation | 
+ | Bool : Players Must Be Saw ![](https://imgur.com/uhNXQB3) | The component will automaticly search for player controller pawn at activation | 
 
 
