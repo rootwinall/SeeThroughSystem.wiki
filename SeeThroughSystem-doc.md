@@ -6,7 +6,7 @@ See Tutorial video here :
 Class list : 
 
 ## SeeThroughSystemManager
-![](https://i.imgur.com/FK4FCfv.png)
+![](https://i.imgur.com/l2oRbL2.png)
 Parent class : Actor Component.
 This component must be present once in the level. You can add it on the GameState, on the actor of your camera or on the PlayerController.
 This component takes care of listing the actors to be seen and hide the obstacles meshes.
