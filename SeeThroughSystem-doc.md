@@ -42,6 +42,7 @@ _Parent class_ : Actor Component.
  | -------- | ------------- |
  | ![](https://i.imgur.com/QHsvsa1.png) | **Call in Editor Event** Search all Actor in the level who have CanBeMasked component and refresh their material list.| 
  | ![](https://i.imgur.com/ybjGjoN.png) | **Call in Editor Event** Refresh material list.| 
+
  | Variable | Documentation | 
  | -------- | ------------- |
  | ![](https://i.imgur.com/e6UOOA5.png) | Suffixe to add to the current path name material to find the masked version.| 
