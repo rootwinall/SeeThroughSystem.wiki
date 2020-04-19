@@ -20,7 +20,7 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Auto Activate** ![](https://i.imgur.com/fhrxsjz.png) | Auto activate itself after a short delay See : **DelayBeforeAutoActivate** | 
  | **Collision Types** ![](https://i.imgur.com/haHPRkI.png) | Collisions types to detect obstacles with Capsules Traces | 
  | **Location Effect Offset** ![](https://i.imgur.com/H5QgqWG.png) | **Advenced**, Example : Can be use to offset opacity offset on the head of player character | 
- | **Location Effect Offset** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Example : Can be use to offset opacity offset on the head of player character | 
-
+ | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Add to radius trace capsule (Prevent too late fade opacity when moving) | 
+ | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Add to radius trace capsule (Prevent too late fade opacity when moving) | 
 
 
