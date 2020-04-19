@@ -34,5 +34,6 @@ This component takes care of listing the actors to be seen and hide the obstacle
 _Parent class_ : Actor Component.
 
 Add this component to all actor who have potential obstacle mesh. It manage materials list and masked version of that list.
+
 You can add to multiple actors in one time with **Set Selection CanBeMasked Utility** :
 ![](https://i.imgur.com/Y745CXo.png)
