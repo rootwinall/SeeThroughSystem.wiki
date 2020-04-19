@@ -19,6 +19,6 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Players Must Be Saw** ![](https://i.imgur.com/X6P7tOB.png) | The component will automaticly search for PlayerController pawn at activation | 
  | **Auto Activate** ![](https://i.imgur.com/fhrxsjz.png) | Auto activate itself after a short delay See : **DelayBeforeAutoActivate** | 
  | **Collision Types** ![](https://i.imgur.com/haHPRkI.png) | Collisions types to detect obstacles with Capsules Traces | 
-
+ | **Location Effect Offset** ![](https://i.imgur.com/H5QgqWG.png) | **Advenced** Exemple : Can be use to offset opacity offset on the head of player character | 
 
 
