@@ -60,3 +60,17 @@ _Parameter collection for materials_
  | -------- | ------------- |
  | ![](https://i.imgur.com/7Mez4IT.png) | [ 0,1 : 0,7 ]   Sphere mask on Difference between Pixel direction to camera and center of effect direction to camera | 
  | ![](https://i.imgur.com/YK7WWTf.png) | Masked Dither opacity [ 0 - 2 ] | 
+
+## Materials Functions
+
+**MF_SeeThroughFunction**
+
+![](https://i.imgur.com/wHrWxc0.png)
+
+> If you use opacity in the material you can use the Opacity input to cumulate with the SeeThrough effect.
+
+**MF_SeeThroughWithOpacityMaskFunction**
+
+![](https://i.imgur.com/ufAVqDw.png)
+
+> Same but with Opacity mask option.
