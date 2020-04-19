@@ -26,6 +26,8 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Use Fade Opacity ?** ![](https://i.imgur.com/5rwlDdN.png) | Smooth opacity transition over time. Disable it to gain performance. | 
  | **Fade out Speed** ![](https://i.imgur.com/syUhrhJ.png) | If UseFadeOpacity? true, will be use to put opacity to default value. | 
  | **Fade In Speed** ![](https://i.imgur.com/qH8mpuP.png) | If UseFadeOpacity? true, will be use to put opacity to **MinAlphaWhenHide** value. | 
+ | **Delay Before Auto Activate** ![](https://i.imgur.com/ChDe45F.png) | Delay before auto-activate in seconds.| 
+
 
 
 
