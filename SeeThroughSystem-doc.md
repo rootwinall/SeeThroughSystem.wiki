@@ -8,7 +8,7 @@ Class list :
 ## SeeThroughSystemManager
 ![](https://i.imgur.com/l2oRbL2.png)
 
-Parent class : Actor Component.
+_Parent class_ : Actor Component.
 
 This component must be present once in the level. You can add it on the GameState, on the actor of your camera or on the PlayerController.
 
