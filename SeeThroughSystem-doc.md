@@ -23,5 +23,9 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Add to radius trace capsule (Prevent too late fade opacity when moving) | 
  | **Min Alpha when hide** ![](https://i.imgur.com/dSRJIAH.png) | **Advenced**, Minimum opacity clamp send to material parameter | 
  | **Use Fade Opacity ?** ![](https://i.imgur.com/5rwlDdN.png) | Smooth opacity transition over time. Disable it to gain performance. | 
+ | **Fade off Speed** ![](https://i.imgur.com/syUhrhJ.png) | If UseFadeOpacity? true, will be use to put opacity to default value. | 
+ | **Fade In Speed** ![](https://i.imgur.com/qH8mpuP.png) | If UseFadeOpacity? true, will be use to put opacity to **MinAlphaWhenHide** value. | 
+
+
 
 
