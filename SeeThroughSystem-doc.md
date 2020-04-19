@@ -48,7 +48,7 @@ _Parent class_ : Actor Component.
  | **Suffix Masked asset name** ![](https://i.imgur.com/jwbSCxG.png) | Suffixe to add to the current path name material to find the masked version.| 
  | **Notify Not Found Materials** ![](https://i.imgur.com/6N6oNRA.png) | Notify with print missing masked version file | 
  | **Auto Create Missing Masked Instance** ![](https://i.imgur.com/30YRd7V.png) | Auto create Masked material asset version if it missing | 
- | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generated | 
+ | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generation| 
 
 
 
