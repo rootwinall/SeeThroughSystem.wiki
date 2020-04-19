@@ -46,6 +46,6 @@ _Parent class_ : Actor Component.
  | Variable | Documentation | 
  | -------- | ------------- |
  | ![](https://i.imgur.com/jwbSCxG.png) | Suffixe to add to the current path name material to find the masked version.| 
- | ![](https://i.imgur.com/ybjGjoN.png) | **Call in Editor Event** Refresh material list.| 
-
+ | ![](https://i.imgur.com/6N6oNRA.png) | Notify with print missing masked version file | 
+ | ![](https://i.imgur.com/30YRd7V.png) | Auto create Masked material asset version if it missing | 
 
