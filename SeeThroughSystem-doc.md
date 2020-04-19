@@ -28,7 +28,10 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Fade In Speed** ![](https://i.imgur.com/qH8mpuP.png) | If UseFadeOpacity? true, will be use to put opacity to **MinAlphaWhenHide** value. | 
  | **Delay Before Auto Activate** ![](https://i.imgur.com/ChDe45F.png) | Delay before auto-activate in seconds.| 
 
+## CanBeMasked
+![](https://i.imgur.com/yeYOUJT.png)
 
+_Parent class_ : Actor Component.
 
 
 
