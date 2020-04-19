@@ -58,5 +58,5 @@ _Parameter collection for materials_
 
  | Parameters | Documentation | 
  | -------- | ------------- |
- | ![](https://i.imgur.com/7Mez4IT.png) |  | 
- | ![](https://i.imgur.com/YK7WWTf.png) |  | 
+ | ![](https://i.imgur.com/7Mez4IT.png) | [ 0.1 : 0.7 ]   Sphere mask on Difference between Pixel direction to camera and center of effect direction to camera | 
+ | ![](https://i.imgur.com/YK7WWTf.png) | Masked Dither opacity [ 0 - 2 ] | 
