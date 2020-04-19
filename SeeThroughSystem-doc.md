@@ -45,7 +45,7 @@ _Parent class_ : Actor Component.
 
  | Variable | Documentation | 
  | -------- | ------------- |
- | ![](https://i.imgur.com/e6UOOA5.png) | Suffixe to add to the current path name material to find the masked version.| 
+ | ![](https://i.imgur.com/jwbSCxG.png) | Suffixe to add to the current path name material to find the masked version.| 
  | ![](https://i.imgur.com/ybjGjoN.png) | **Call in Editor Event** Refresh material list.| 
 
 
