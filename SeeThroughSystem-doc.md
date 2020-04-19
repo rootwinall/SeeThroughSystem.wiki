@@ -21,6 +21,7 @@ This component takes care of listing the actors to be seen and hide the obstacle
  | **Collision Types** ![](https://i.imgur.com/haHPRkI.png) | Collisions types to detect obstacles with Capsules Traces | 
  | **Location Effect Offset** ![](https://i.imgur.com/H5QgqWG.png) | **Advenced**, Example : Can be use to offset opacity offset on the head of player character | 
  | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Add to radius trace capsule (Prevent too late fade opacity when moving) | 
- | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advenced**, Add to radius trace capsule (Prevent too late fade opacity when moving) | 
+ | **Min Alpha when hide** ![](https://i.imgur.com/dSRJIAH.png) | **Advenced**, Minimum opacity clamp send to material parameter | 
+ | **Use Fade Opacity ? ** ![]https://i.imgur.com/5rwlDdN.png) | Smooth opacity transition over time, Disable it to gain performance. | 
 
 
