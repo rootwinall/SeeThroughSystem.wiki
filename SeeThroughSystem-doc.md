@@ -51,4 +51,8 @@ _Parent class_ : Actor Component.
  | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generation| 
 
 
-
+## MPC_SeeThroughSystemParams
+ | Parameters | Documentation | 
+ | -------- | ------------- |
+ | ![](https://i.imgur.com/7Mez4IT.png) |  | 
+ | ![](https://i.imgur.com/YK7WWTf.png) |  | 
