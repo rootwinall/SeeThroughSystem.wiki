@@ -53,7 +53,9 @@ _Parent class_ : Actor Component.
 
 ## MPC_SeeThroughSystemParams
 ![](https://i.imgur.com/11y4uK4.png)
+
 _Parameters collections for materials_
+
  | Parameters | Documentation | 
  | -------- | ------------- |
  | ![](https://i.imgur.com/7Mez4IT.png) |  | 
