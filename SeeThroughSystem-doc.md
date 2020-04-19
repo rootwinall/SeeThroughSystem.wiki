@@ -14,8 +14,8 @@ This component must be present once in the level. You can add it on the GameStat
 
 This component takes care of listing the actors to be seen and hide the obstacles meshes.
 
-|Variable|Documentation|
-------------------------
-|Bool : Players Must Be Saw|The component will automaticly search for player controller pawn at activation|
+ | Variable | Documentation | 
+ | -------- | ------------- |
+ | Bool : Players Must Be Saw | The component will automaticly search for player controller pawn at activation | 
 
 
