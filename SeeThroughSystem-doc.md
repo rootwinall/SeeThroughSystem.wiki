@@ -40,7 +40,7 @@ _Parent class_ : Actor Component.
 
  | Event | Documentation | 
  | -------- | ------------- |
- | **Refresh All Actors with CanBeMasked ** ![](https://i.imgur.com/QHsvsa1.png) | **Call in Editor Event** Search all Actor in the level who have CanBeMasked component and refresh their material list.| 
+ | **Refresh All Actors with CanBeMasked** ![](https://i.imgur.com/QHsvsa1.png) | **Call in Editor Event** Search all Actor in the level who have CanBeMasked component and refresh their material list.| 
  | ![](https://i.imgur.com/ybjGjoN.png) | **Call in Editor Event** Refresh material list.| 
 
  | Variable | Documentation | 
