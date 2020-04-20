@@ -2,7 +2,7 @@
 The plugin use masked material and a material function to create a SeeThrough circle with low opacity.
 To achive this you need to add the **MF_SeeThroughFunction** Function to your materials. (See [Materials-Functions](https://github.com/rootwinall/SeeThroughSystem/wiki#materials-functions) ).
 
-And create a masked version of your opaque material, (Can be done automaticly with **CanBeMasked**  Component).
+And create a masked version of your opaque material (Can be done automaticly with **CanBeMasked**  Component).
 The **SeeThroughSystemManager** component will detect the concerned meshes that need to be put in masked, and the **CanBeMasked** component will handle self masked.
 
 # How to use :
