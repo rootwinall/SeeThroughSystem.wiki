@@ -45,8 +45,6 @@ _Parent class_ : Actor Component.
 
 
 
-
-
 ## CanBeMasked
 ![](https://i.imgur.com/yeYOUJT.png)
 
@@ -69,6 +67,10 @@ _Parent class_ : Actor Component.
  | **Auto Create Missing Masked Instance** ![](https://i.imgur.com/30YRd7V.png) | Auto create Masked material asset version if it missing | 
  | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generation| 
 
+
+ | Functions| Documentation | 
+ | -------- | ------------- |
+ | **Set Masked Version** . . . ![](https://i.imgur.com/yCK8cnp.png) | Change materials from default to masked or from masked to default. | 
 
 ## MPC_SeeThroughSystemParams
 ![](https://i.imgur.com/11y4uK4.png)
