@@ -1,4 +1,6 @@
 # How it work ?
+![](https://i.imgur.com/TD93bI6.png)
+
 The plugin use masked material and a material function to create a SeeThrough circle with low opacity.
 To achive this you need to add the **MF_SeeThroughFunction** Function to your materials. (See [Materials-Functions](https://github.com/rootwinall/SeeThroughSystem/wiki#materials-functions) ).
 
