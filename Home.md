@@ -36,6 +36,17 @@ _Parent class_ : Actor Component.
  | **Fade In Speed** ![](https://i.imgur.com/qH8mpuP.png) | If UseFadeOpacity? true, will be use to put opacity to **MinAlphaWhenHide** value. | 
  | **Delay Before Auto Activate** ![](https://i.imgur.com/ChDe45F.png) | Delay before auto-activate in seconds.| 
 
+
+ | Functions| Documentation | 
+ | -------- | ------------- |
+ | **SetCameraToUse** ![](https://i.imgur.com/m1vLPB3.png) | Set the camera to use for trace direction. | 
+ | **AddActorMustBeSeen** ![](https://i.imgur.com/ZdiugZS.png) | Add actor that must be seen. | 
+ | **RemoveActorMustBeSeen** ![](https://i.imgur.com/RpbJzHV.png) | Remove actor that must be seen. | 
+
+
+
+
+
 ## CanBeMasked
 ![](https://i.imgur.com/yeYOUJT.png)
 
