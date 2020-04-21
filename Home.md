@@ -39,7 +39,7 @@ _Parent class_ : Actor Component.
 
  | Functions| Documentation | 
  | -------- | ------------- |
- | **SetCameraToUse** ![](https://i.imgur.com/m1vLPB3.png) | Set the camera to use for trace direction. | 
+ | **SetCameraToUse** ![](https://i.imgur.com/TiWNHWA.png) | Set the camera to use for trace direction. | 
  | **AddActorMustBeSeen** ![](https://i.imgur.com/ZdiugZS.png) | Add actor that must be seen. | 
  | **RemoveActorMustBeSeen** ![](https://i.imgur.com/RpbJzHV.png) | Remove actor that must be seen. | 
 
