@@ -136,10 +136,10 @@ _Parameter collection for materials_
 
 #2 Add the SeeThroughSystem material function to yours masters materials 
 
-#3 select actors that Can be an obstacles and Add them a CanBeMasked component.
+#3 Select actors that Can be an obstacles then add them a CanBeMasked component.
 
-#4 Call editor évent to generated masked material version asset
+#4 Call-In-Editor-Event to generate material masked version
 
-#5 See full documentation for more détails lien github
+#5 See full documentation for more détails *https://github.com/rootwinall/SeeThroughSystem/wiki*
 
 
