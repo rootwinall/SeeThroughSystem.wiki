@@ -130,5 +130,16 @@ _Parameter collection for materials_
 #7 See tutorial video for implementation details
 
 
+# Demo Video
+
+#1 Add to your GameState a SeeThroughSystem Manager component
+
+#2 Add the SeeThroughSystem material function to yours masters materials 
+
+#3 select actors that Can be an obstacles and Add them a CanBeMasked component.
+
+#4 Call editor évent to generated masked material version asset
+
+#5 See full documentation for more détails lien github
 
 
