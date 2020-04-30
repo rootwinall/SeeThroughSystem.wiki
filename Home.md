@@ -63,12 +63,12 @@ _Parent class_ : Actor Component.
 
  | Event | Documentation | 
  | -------- | ------------- |
- | **Refresh All Actors with CanBeMasked** ![](https://i.imgur.com/QHsvsa1.png) | **Call in Editor Event** Search all Actor in the level who have CanBeMasked component and refresh their material list.| 
+ | **Refresh All Actors with CanBeMasked** ![](https://i.imgur.com/QHsvsa1.png) | **Call in Editor Event** Search all Actors in the level who got the CanBeMasked component and refresh their material list.| 
  | ![](https://i.imgur.com/ybjGjoN.png) | **Call in Editor Event** Refresh material list.| 
 
  | Variable | Documentation | 
  | -------- | ------------- |
- | **Suffix Masked asset name** ![](https://i.imgur.com/jwbSCxG.png) | Suffixe to add to the current path name material to find the masked version.| 
+ | **Suffix Masked asset name** ![](https://i.imgur.com/jwbSCxG.png) | Suffix to add to the current path name material to find the masked version.| 
  | **Notify Not Found Materials** ![](https://i.imgur.com/kTc6gPU.png) | Notify with print missing masked version file | 
  | **Auto Create Missing Masked Instance** ![](https://i.imgur.com/30YRd7V.png) | Auto create Masked material asset version if it missing | 
  | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generation| 
