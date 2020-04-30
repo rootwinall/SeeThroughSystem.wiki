@@ -56,9 +56,9 @@ Only one SeeThroughSystemManager component must be added to the level.
 
 _Parent class_ : Actor Component.
 
-> Add this component to all actor who have potential obstacle mesh. It manage materials list and masked version of that list.
+> Add this component to all actors that are possible obstacle meshes. Manages the materials list and the masked version of that list.
 
-> You can add to multiple actors in one time with **Set Selection CanBeMasked Utility** :
+> You can add the component to multiple actors with **Set Selection CanBeMasked Utility** :
 ![](https://i.imgur.com/egMhp9i.png)
 
  | Event | Documentation | 
