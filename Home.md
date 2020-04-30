@@ -117,17 +117,17 @@ _Parameter collection for materials_
 # Video preview : 
 #1 Easy to add to your project
 
-#2 Work with all template
+#2 Works with all template 
 
 #3 One material function to add to your master material
 
 #4 Automatic generated masked material
 
-#5 Work with opaque, masked,translucent … material 
+#5 Works with opaque, masked,translucent … material 
 
-#6 All settings easly customzable
+#6 All settings easily customizable
 
-#7 See tutorial vidéo for implementation details
+#7 See tutorial video for implementation details
 
 
 
