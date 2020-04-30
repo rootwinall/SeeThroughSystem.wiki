@@ -102,3 +102,8 @@ _Parameter collection for materials_
 ![](https://i.imgur.com/ufAVqDw.png)
 
 > Same but with Opacity mask option.
+**MF_SeeThroughAttributesFunction**
+
+![](https://i.imgur.com/9ivaCEr.png)
+
+> Same with material Attributes.
