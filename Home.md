@@ -110,3 +110,18 @@ _Parameter collection for materials_
 ![](https://i.imgur.com/9ivaCEr.png)
 
 > Same with material Attributes.
+
+
+**Videos Text :**
+
+# Video preview : 
+#1 Easy to add to your project
+#2 Work with all template
+#3 One material function to add to your master material
+#4 Automatic generated masked material
+#5 Work with opaque, masked,translucent … material 
+#6 All settings easly customzable
+#7 See tutorial vidéo for implementation details
+
+
+
