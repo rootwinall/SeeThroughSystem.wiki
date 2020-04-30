@@ -33,8 +33,7 @@ Only one SeeThroughSystemManager component must be added to the level.
  | **Auto Activate** ![](https://i.imgur.com/fhrxsjz.png) | The component activates itself after the delay set in  **DelayBeforeAutoActivate** | 
  | **Collision Types** ![](https://i.imgur.com/haHPRkI.png) | Collisions types to detect obstacles with Capsules Traces | 
  | **Use Camera Chanel Collision** ![](https://i.imgur.com/cq7dhmD.png) | /!\ Careful /!\ Will use MultiCapsuleTraceByChannel can cause bug if there are multiple obstacles.|
-| **Location Effect Offset** ![](https://i.imgur.com/H5QgqWG.png) | **Advanced**, Option: Offsets the center of the opacity circle.
-i.e. Center the effect around a character's head. | 
+| **Location Effect Offset** ![](https://i.imgur.com/H5QgqWG.png) | **Advanced**, Option: Offsets the center of the opacity circle. i.e. Center the effect around a character's head. | 
  | **Trace Capsule Radius Add** ![](https://i.imgur.com/TspF4kA.png) | **Advanced**, Option: Increases the Trace Capsules' radius. | 
 |**Trace complex**  . . . . . . . ![](https://i.imgur.com/julBxty.png)| Use Complex collision |
  | **Min Alpha when hide** ![](https://i.imgur.com/dSRJIAH.png) | **Advanced**, Option: Minimal opacity limit sent to the material. | 
