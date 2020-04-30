@@ -69,8 +69,8 @@ _Parent class_ : Actor Component.
  | Variable | Documentation | 
  | -------- | ------------- |
  | **Suffix Masked asset name** ![](https://i.imgur.com/jwbSCxG.png) | Suffix to add to the current path name material to find the masked version.| 
- | **Notify Not Found Materials** ![](https://i.imgur.com/kTc6gPU.png) | Notify with print missing masked version file | 
- | **Auto Create Missing Masked Instance** ![](https://i.imgur.com/30YRd7V.png) | Auto create Masked material asset version if it missing | 
+ | **Notify Not Found Materials** ![](https://i.imgur.com/kTc6gPU.png) | Notify with a print message when the masked version of the file is missing. | 
+ | **Auto Create Missing Masked Instance** ![](https://i.imgur.com/30YRd7V.png) | Auto-create Masked material asset version if missing. | 
  | **Lists of materials, Default and masked version** ![](https://i.imgur.com/QFyLy0v.png) |Auto generated, but editable after generation| 
 
 
@@ -97,7 +97,7 @@ _Parameter collection for materials_
 
 ![](https://i.imgur.com/wHrWxc0.png)
 
-> If you use opacity in the material you can use the Opacity input to cumulate with the SeeThrough effect.
+> If you use opacity in the material you can use the Opacity input to add up with the SeeThrough effect.
 
 **MF_SeeThroughWithOpacityMaskFunction**
 
@@ -125,7 +125,7 @@ _Parameter collection for materials_
 
 #5 Works with opaque, masked,translucent … material 
 
-#6 All settings easily customizable
+#6 All settings customizable with ease
 
 #7 See tutorial video for implementation details
 
