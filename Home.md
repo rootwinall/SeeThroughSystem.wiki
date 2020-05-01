@@ -111,12 +111,12 @@ _Parameter collection for materials_
 
 > Same with material Attributes.
 
-# If it not working check list : 
+# If it not working - check list : 
 
-* Verify that MF_SeeThroughSystem is in parent material. [See Image](https://i.imgur.com/AYiTDdK.png)
+* Check that MF_SeeThroughSystem is in parent material. [See Image](https://i.imgur.com/AYiTDdK.png)
 
-* Verify that the actor has a CanBeMasked Component.  [See Image](https://i.imgur.com/EVWLInM.png)
+* Check the actor has a CanBeMasked Component.  [See Image](https://i.imgur.com/EVWLInM.png)
 
-* Verify that masked material list is not empty or filled of none references. [See Image](https://i.imgur.com/EVWLInM.png)
+* Check that masked material list is not empty or filled of none references. [See Image](https://i.imgur.com/EVWLInM.png)
 
-* Verify Mesh Profile Collision and Mesh Collision Shape.
+* Check Mesh Profile Collision and Mesh Collision Shape.
