@@ -115,7 +115,7 @@ _Parameter collection for materials_
 
 * Verify that MF_SeeThroughSystem is in parent material.
 
-* Verify that the actor has a CanBeMasked Component
+* Verify that the actor has a CanBeMasked Component  [See Image](https://i.imgur.com/EVWLInM.png)
 
 * Verify that masked material list is not empty or filled of none references
 
