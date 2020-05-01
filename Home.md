@@ -117,6 +117,6 @@ _Parameter collection for materials_
 
 * Check the actor has a CanBeMasked Component.  [See Image](https://i.imgur.com/EVWLInM.png)
 
-* Check that masked material list is not empty or filled of none references. [See Image](https://i.imgur.com/EVWLInM.png)
+* Check the masked material list is not empty or filled of none references. [See Image](https://i.imgur.com/EVWLInM.png)
 
 * Check Mesh Profile Collision and Mesh Collision Shape.
