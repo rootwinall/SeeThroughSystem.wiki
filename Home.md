@@ -111,35 +111,12 @@ _Parameter collection for materials_
 
 > Same with material Attributes.
 
+# If it not working check list : 
 
-**Videos Text :**
+* Verify that MF_SeeThroughSystem is in parent material.
 
-# Video preview : 
-#1 Easy to add to your project
+* Verify that the actor has a CanBeMasked Component
 
-#2 Works with all template 
+* Verify that masked material list is not empty or filled of none references
 
-#3 One material function to add to your master material
-
-#4 Automatic generated masked material
-
-#5 Works with opaque, masked,translucent … material 
-
-#6 All settings customizable with ease
-
-#7 See tutorial video for implementation details
-
-
-# Demo Video
-
-#1 Add to your GameState a SeeThroughSystem Manager component
-
-#2 Add the SeeThroughSystem material function to yours masters materials 
-
-#3 Select actors that can be obstacles then attach a CanBeMasked component to them.
-
-#4 Call-In-Editor-Event to generate material masked version
-
-#5 See full documentation for more détails *https://github.com/rootwinall/SeeThroughSystem/wiki*
-
-
+* Verify Mesh Profile Collision and Mesh Collision Shape
